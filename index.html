@@ -54,7 +54,7 @@ const retos=[
 "Recreá la foto de una película romántica con otro invitado 🎬",
 "Averiguá cómo conoció alguien a los novios y chocá los cinco ✋",
 "Bailá un lento de 30 segundos con una silla 🪑",
-"Dedicatoria de 5 segundos para los novios con copa en mano.
+"Dedicatoria de 5 segundos para los novios con copa en mano",
 "Baila con la novia 🎶",
 "Junta 4 personas y levanten al novio"];
 const n=retos.length,paso=360/n,w=document.getElementById('w'),b=document.getElementById('b'),res=document.getElementById('res');
@@ -72,7 +72,7 @@ b.disabled=true;res.hidden=true;
 w.style.transform=`rotate(${giro}deg)`;
 const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
 setTimeout(()=>{
-res.innerHTML=retos[i]+'<small>Desafío número '+(i+1)+';
+res.innerHTML=retos[i]+'<small>Desafío número '+(i+1)+'</small>';
 res.hidden=false;b.disabled=false;b.textContent='Girar otra vez';
 res.scrollIntoView({behavior:'smooth',block:'nearest'});
 },quieto?100:4600);
