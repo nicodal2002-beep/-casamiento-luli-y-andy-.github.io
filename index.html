@@ -38,24 +38,25 @@ button:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
 <script>
 // DESAFÍOS: uno por línea, entre comillas y con coma al final
 const retos=[
-"Sacate una foto con un pelado ✨",
-"Brindá con un shot (o un vaso de agua) con la novia 🥂",
-"Brindá con un shot (o un vaso de agua) con el novio 🥃",
+"Foto con un desconocido",
+"Brindá con un shot con la novia 🥂",
+"Brindá con un shot con el novio 🥃",
 "Sacá a bailar a alguien que no conozcas 💃",
 "Sacate una selfie con los novios haciendo caras raras 🤪",
-"Pedile a la persona más grande de la fiesta un consejo de amor 💌",
+"Sacate una foto al principio y al final de la fiesta",
 "Hacé un brindis de 20 segundos por la pareja 🎤",
 "Armá un trencito con al menos 5 personas 🚂",
 "Sacate una foto con alguien vestido del mismo color que vos 🎨",
 "Imitá el baile del novio o de la novia 🕺",
 "Grabá un video con un mensaje para los novios en su primer aniversario 🎥",
 "Sacate una foto grupal con todos los de otra mesa 📸",
-"Hacele un cumplido sincero a tres personas 💛",
+"Una foto con el mas joven de la fiesta",
 "Recreá la foto de una película romántica con otro invitado 🎬",
 "Averiguá cómo conoció alguien a los novios y chocá los cinco ✋",
 "Bailá un lento de 30 segundos con una silla 🪑",
-"Conseguí prestado un accesorio y posá como modelo 🕶️",
-"Cantales a los novios el estribillo de una canción de amor 🎶"];
+"Dedicatoria de 5 segundos para los novios con copa en mano.
+"Baila con la novia 🎶",
+"Junta 4 personas y levanten al novio"];
 const n=retos.length,paso=360/n,w=document.getElementById('w'),b=document.getElementById('b'),res=document.getElementById('res');
 const col=['#d7c6a1','#fffdf8','#c6c9b9'];
 const p=(a,r)=>[r*Math.sin(a*Math.PI/180),-r*Math.cos(a*Math.PI/180)];
@@ -71,7 +72,7 @@ b.disabled=true;res.hidden=true;
 w.style.transform=`rotate(${giro}deg)`;
 const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
 setTimeout(()=>{
-res.innerHTML=retos[i]+'<small>Desafío número '+(i+1)+'. Si alguien no quiere sumarse, buscá otro cómplice.</small>';
+res.innerHTML=retos[i]+'<small>Desafío número '+(i+1)+';
 res.hidden=false;b.disabled=false;b.textContent='Girar otra vez';
 res.scrollIntoView({behavior:'smooth',block:'nearest'});
 },quieto?100:4600);
